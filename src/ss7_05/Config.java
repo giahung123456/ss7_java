@@ -11,6 +11,6 @@ public class Config {
 //       double MIN_AMOUNT = 10;
        Config.MIN_AMOUNT=3;
 //      final double MAX_AMOUNT = 100;
-      Config.MAX_AMOUNT=2;
+//      Config.MAX_AMOUNT=2;
    }
 }
